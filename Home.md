@@ -1,4 +1,5 @@
 Welcome to the Preparation-Committee wiki!
+
 使命、愿景和价值观是组织或个人在塑造其方向和行为时的关键元素，它们在不同方面起到重要作用。下面是它们的区别：
 
 1. 使命（Mission）:
